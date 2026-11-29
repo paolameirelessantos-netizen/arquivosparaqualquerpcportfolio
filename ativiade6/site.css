@@ -39,11 +39,50 @@ h1{
     font-weight: bold;
     transition: 0.3s; }
 
-
+    
 
 
 
 .botao-inicio:hover { 
     background-color: rgb(40, 100, 100); 
     transform: scale(1.05); }
-/* sitezinho dos código prismic 40 usos de hoover criativo 
+
+
+
+.botao-opcao {
+    padding: 12px 25px;
+    background-color: rgb(47, 179, 179);
+    color: bisque;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.opcoes-dinamicas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.botao-opcao {
+    padding: 12px 25px;
+    background-color: rgb(47, 179, 179);
+    color: bisque;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.botao-opcao:hover {
+    background-color: rgb(40, 100, 100);
+    transform: scale(1.05);
+}
+
+    /* sitezinho dos código prismic 40 usos de hoover criativo 

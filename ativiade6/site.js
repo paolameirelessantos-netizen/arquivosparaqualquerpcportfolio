@@ -5,6 +5,13 @@ function site(){
     nome = prompt("Qual é seu nome?");
     mostrar = document.getElementById('mostrar');
 
-    mostrar.innerHTML = `<p>Olá! ${nome}! Seja bem vindo seu boçal.</p>`;
-}
+  
+    mostrar.innerHTML = `
+        <p id="texto-boas-vindas">Olá! ${nome}! Seja bem vindo seu boçal. Que tal um jogo?</p>
+        <div class="opcoes-dinamicas">
+            <a href="../piano.html" class="botao-opcao">Sim</a>
+            <a href="#" id="btn-nao" class="botao-opcao">Não</a>
+        </div>
+    `;
 
+}

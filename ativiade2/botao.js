@@ -8,6 +8,7 @@ function nao() {
 
 
 function aleatório(){
-    let numeroAleatorio = Math.random();
+    let numeroAleatorio = Math.floor(Math.random() * 100);
     alert(" O número é "  +  numeroAleatorio);
 }
+

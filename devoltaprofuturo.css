@@ -1,0 +1,39 @@
+body{
+
+    background-image: url("https://media1.tenor.com/m/Acgz8Zydc0QAAAAd/michael-jackson-beat-it.gif");
+}
+
+h1{
+     background-color: rgb(60, 51, 39);
+    text-align: center;
+}
+
+
+button { 
+    padding: 12px 25px; 
+    border-radius: 25px; 
+    font-size: 18px; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+
+
+.botao-inicio { 
+    position: fixed; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    padding: 12px 20px;
+    background-color: rgb(141, 7, 7); 
+    color: bisque; 
+    text-decoration: none; 
+    border-radius: 25px; 
+    font-size: 35px; 
+    font-weight: bold; 
+    cursor: pointer;
+    transition: top 0.2s, left 0.2s; 
+}
+
+.botao-inicio:hover { 
+    background-color: rgb(110, 102, 102); 
+}

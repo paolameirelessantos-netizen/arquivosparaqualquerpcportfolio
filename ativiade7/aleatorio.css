@@ -1,31 +1,30 @@
 body{
-    background-image: url("https://i.pinimg.com/originals/2f/10/09/2f10099e013d30e02230ea4d6ad6cd66.gif");
-    background-size: 25%;
+    background-image: url("https://media1.tenor.com/m/aeBpp6TxOxQAAAAd/chris-descolado.gif");
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 20px;
+    min-height: 100vh; 
+    margin: 0; 
+}
+
+
+h1 {
+    font-size: 42px;
+    color: #ffcc00;
+    
 }
 
 button {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    padding: 12px 25px;
-    background-color: rgb(47, 179, 179);
-    color: bisque;
-    text-decoration: none;
-    border-radius: 25px;
-    font-size: 18px;
+    background-color: #997b8b;
+    color: white;
+    font-size: 24px;
     font-weight: bold;
-}
-
-h1{
-     background-color: rgb(60, 51, 39);
-    text-align: center;
-}
-
- p{
-     background-color: rgb(181, 168, 153);
-    text-align: center;
-    font-size: 250%;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
 }
 
 .botao-inicio { 
@@ -37,13 +36,16 @@ h1{
     border-radius: 25px; 
     font-size: 16px; 
     font-weight: bold;
-    transition: 0.3s; }
+    transition: 0.3s; 
+}
 
 
 
 
-
-.botao-inicio:hover { 
-    background-color: rgb(40, 100, 100); 
-    transform: scale(1.05); }
-/* sitezinho dos código prismic 40 usos de hoover criativo 
+#resultado {
+    margin-top: 30px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #ff0000;
+    text-shadow: 2px 2px 5px black;
+}

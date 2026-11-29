@@ -13,11 +13,11 @@ function sorte(){
 
     if(num > 50){
         contasorte++;
-        mostrar.innerHTML = `<p>SORTE: ${num}</p><img src="https://img.magnific.com/psd-premium/lucky-em-portugues-clover-com-a-palavra-sorte-em-renderizacao-3d_363450-7386.jpg?semt=ais_hybrid&w=740&q=80">`;
+        mostrar.innerHTML = `<p>SORTE: ${num}</p><img src="https://i.pinimg.com/1200x/f9/9a/48/f99a48d6e1d2e3ca97b08ef56e9769b0.jpg">`;
 
     }else{
         contaazar++;
-        mostrar.innerHTML = `<p>AZAR: ${num}</p><img src="https://blogs.correiobraziliense.com.br/aricunha/wp-content/uploads/sites/13/2024/09/azar.png">`;
+        mostrar.innerHTML = `<p>AZAR: ${num}</p><img src="https://i.pinimg.com/736x/f3/bf/75/f3bf7515979bde7c8c3512c222f6c4df.jpg">`;
 
     }
  
@@ -30,5 +30,9 @@ function sorte(){
     if(num == 67){
 
         alert ("Azar fortíssimo filho");
+    }
+
+     if(num == 0){
+        alert("Sinto que vai ganhar a mega da virada no final do ano. Sozinho ainda por cima");
     }
 }
