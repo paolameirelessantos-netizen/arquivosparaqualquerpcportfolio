@@ -1,7 +1,15 @@
 body{
     background-image: url("https://i.pinimg.com/originals/53/61/1f/53611f86cd0fd7f5a478a10ae37e189f.gif");
     background-size: 25%;
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
 }
+
+
+/* Força o cursor de piano em toda a página e em todos os elementos */
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+}
+
 
 button {
     position: absolute;

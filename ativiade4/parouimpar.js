@@ -17,9 +17,9 @@ function parouimpar(){
     else(
         alert (" o número "  + numero +  " é impar né cacete")
     )
+
+   
   
-
-
     
 }
 

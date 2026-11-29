@@ -1,7 +1,15 @@
 body{
     background-image: url("https://media.tenor.com/1udt1Z3DPyMAAAAM/laughing-everybody-hates-chris.gif");
     background-size: 35%;
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+
 }
+
+/* Força o cursor de piano em toda a página e em todos os elementos */
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+}
+
 
 
 a p{
@@ -21,7 +29,7 @@ a p{
 
 
 a p:hover{
-    background-color: rgb(53, 58, 58);
+    background-color: rgb(160, 180, 180);
     transform: scale(1.2);
     text-decoration: none;
 }
@@ -32,7 +40,5 @@ h1 {
 }
 
 
-body {
-  cursor: url("https://img.icons8.com/ios7/1200/cursor.jpg"), auto;
-}
+
 

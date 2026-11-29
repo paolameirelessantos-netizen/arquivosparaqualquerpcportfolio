@@ -1,6 +1,12 @@
 body{
     background-image: url("https://i.pinimg.com/originals/2f/10/09/2f10099e013d30e02230ea4d6ad6cd66.gif");
     background-size: 25%;
+    cursor: url("https://cdn.cursors-4u.net/previews/azure-chrome-aura-cursor-set-azure-chrome-aura-lin-a48145fb-anim-96.webp"), auto !important;
+}
+
+/* Força o cursor de piano em toda a página e em todos os elementos */
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
 }
 
 button {

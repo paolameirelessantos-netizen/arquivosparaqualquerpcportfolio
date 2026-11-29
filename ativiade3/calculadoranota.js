@@ -15,5 +15,15 @@ function calcular(){
     else{
         alert( "Você ainda precisa tirar "  + resultado +  " no terceiro trimestre para ser aprovado, vc insulta a minha inteligência");
     }
+
+
+
+  
 }
- 
+
+
+    
+
+
+
+  

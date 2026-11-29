@@ -1,5 +1,11 @@
 body{
     background-image: url("https://static.wikia.nocookie.net/liga-da-zueira-oficial/images/3/31/Chris.png/revision/latest/scale-to-width-down/400?cb=20230211171614&path-prefix=pt-br");
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+}
+
+/* Força o cursor de piano em toda a página e em todos os elementos */
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
 }
 
 .botao-voltar{

@@ -1,6 +1,12 @@
 body{
 
     background-image: url("https://media1.tenor.com/m/Acgz8Zydc0QAAAAd/michael-jackson-beat-it.gif");
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+}
+
+/* Força o cursor de piano em toda a página e em todos os elementos */
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
 }
 
 h1{

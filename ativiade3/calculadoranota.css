@@ -1,5 +1,11 @@
 body{
     background-image: url("https://i.makeagif.com/media/4-16-2021/CcSqcO.gif");
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+}
+
+/* Força o cursor de piano em toda a página e em todos os elementos */
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
 }
 
 button {
