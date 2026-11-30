@@ -11,14 +11,21 @@ function sorte(){
     let mostrar = document.getElementById('resultado');
     
 
-    if(num > 50){
+     if (num === 67) {
+        contaazar++; 
+        mostrar.innerHTML = `<p>AURA: ${num}</p><img src="https://i.pinimg.com/736x/ce/40/06/ce4006e1073ec668d240a98fd367dd18.jpg">`;
+    } else if (num > 50) {
         contasorte++;
-        mostrar.innerHTML = `<p>SORTE: ${num}</p><img src="https://i.pinimg.com/1200x/f9/9a/48/f99a48d6e1d2e3ca97b08ef56e9769b0.jpg">`;
+        mostrar.innerHTML = `<p>SORTE: ${num}</p><img src="https://pinimg.com">`;
 
-    }else{
+
+     } else if (num === 0) {
+        contaazar++;
+
+        mostrar.innerHTML = `<p>AZAR OU SORTE: ${num}</p><img src="https://i.pinimg.com/736x/3c/3d/bf/3c3dbf29bc9614b24d21e1d896a24342.jpg">`;
+    } else {
         contaazar++;
         mostrar.innerHTML = `<p>AZAR: ${num}</p><img src="https://i.pinimg.com/736x/f3/bf/75/f3bf7515979bde7c8c3512c222f6c4df.jpg">`;
-
     }
  
     

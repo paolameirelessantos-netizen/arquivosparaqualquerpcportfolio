@@ -66,3 +66,12 @@ h1 {
     margin: 10px auto;  
 }
 
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    color: rgb(82, 31, 7);
+    font-weight: bold;
+    font-size: 35px;
+}

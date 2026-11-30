@@ -1,0 +1,44 @@
+body{
+    background-image: url("https://media.tenor.com/1udt1Z3DPyMAAAAM/laughing-everybody-hates-chris.gif");
+    background-size: 35%;
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+
+}
+
+
+html, body, * {
+    cursor: url("https://cdn.cursors-4u.net/previews/iori-pointing-10087613-anim-128.webp"), auto !important;
+}
+
+
+
+a p{
+   background-color: rgb(104, 182, 156);  
+   width: 20%;
+   padding: 15px 0;
+   text-align: center;
+   font-weight: bold;
+   text-decoration: none;
+   border-radius: 15px;
+   transition: 1s all;
+   cursor: pointer;
+   margin: 15px auto;
+
+}
+
+
+
+a p:hover{
+    background-color: rgb(160, 180, 180);
+    transform: scale(1.2);
+    text-decoration: none;
+}
+
+h1 {
+     text-align: center;
+     color: antiquewhite;
+}
+
+
+
+
