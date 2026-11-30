@@ -42,3 +42,10 @@ h1 {
 
 
 
+.botao-baixo p {
+  color: #ff0055; 
+  background-color: #222222; 
+  padding: 20px 20px; 
+  border-radius: 5px; 
+
+}
