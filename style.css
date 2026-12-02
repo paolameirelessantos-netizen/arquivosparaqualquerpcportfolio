@@ -1,3 +1,28 @@
+body.mostrar-abertura::before {
+  content: " ";
+  height: 100vh;
+  width: 100vw;
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background-image: url("https://assets.papelpop.com/wp-content/uploads/2022/08/todo-mundo-odeia-o-chris.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: animacaoAbertura 2s ease 1s 1 normal forwards;
+  pointer-events: none;
+}
+
+
+@keyframes animacaoAbertura {
+  0% { opacity: 1; }
+  75% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+
 body{
     background-image: url("https://media.tenor.com/1udt1Z3DPyMAAAAM/laughing-everybody-hates-chris.gif");
     background-size: 35%;

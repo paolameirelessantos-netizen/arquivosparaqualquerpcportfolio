@@ -16,7 +16,7 @@ function sorte(){
         mostrar.innerHTML = `<p>AURA: ${num}</p><img src="https://i.pinimg.com/736x/ce/40/06/ce4006e1073ec668d240a98fd367dd18.jpg">`;
     } else if (num > 50) {
         contasorte++;
-        mostrar.innerHTML = `<p>SORTE: ${num}</p><img src="https://pinimg.com">`;
+        mostrar.innerHTML = `<p>SORTE: ${num}</p><img src="https://i.pinimg.com/736x/d4/77/91/d47791065f6d48e9389927024836efaf.jpg">`;
 
 
      } else if (num === 0) {

@@ -21,22 +21,6 @@ else if (numero1 < numero2) {
 
 }
 
- 
-
-
-
-    
-
-
-
-
-
-
-
-
-
-
-
 
 
 /*toda função temq te parenteses*/

@@ -23,11 +23,12 @@ html, body, * {
     border-radius: 25px;
     border: 2px solid rgba(255, 228, 196, 0.3);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    font-weight: bold;
 }
 
 .texto-corolido {
     font-size: 3.2rem;
-    font-weight: arial;
+    font-weight: bolder;
     margin: 0;
     background: linear-gradient(
         90deg, 

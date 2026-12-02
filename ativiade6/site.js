@@ -10,7 +10,7 @@ function site(){
         <p id="texto-boas-vindas">Olá! ${nome}! Seja bem vindo seu boçal. Que tal um jogo?</p>
         <div class="opcoes-dinamicas">
             <a href="../piano.html" class="botao-opcao">Sim</a>
-            <a href="#" id="btn-nao" class="botao-opcao">Não</a>
+            <a href="../piano.html" class="botao-opcao">Claro</a>
         </div>
     `;
 
